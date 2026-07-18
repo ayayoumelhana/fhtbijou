@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FCFAF8;
+  --foreground: #2C2523;
+  --color-ivory: #FCFAF8;
+  --color-beige: #F8F1ED;
+  --color-gold: #D8C6A5;
+  --color-blush: #FFF2F0;
+  --color-cherry: #F4C4C4;
+  --color-jade: #2E5C3B;
+  --color-charcoal: #2C2523;
+  --color-softgray: #A29A96;
+}
+
+@theme {
+  --color-ivory: var(--color-ivory);
+  --color-beige: var(--color-beige);
+  --color-gold: var(--color-gold);
+  --color-blush: var(--color-blush);
+  --color-cherry: var(--color-cherry);
+  --color-jade: var(--color-jade);
+  --color-charcoal: var(--color-charcoal);
+  --color-softgray: var(--color-softgray);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-plus-jakarta);
+  --font-inter: var(--font-inter);
+  --font-pinyon: var(--font-pinyon);
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
